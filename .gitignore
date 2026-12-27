@@ -1,0 +1,27 @@
+# Local config & secrets
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+
+# Gradle & Kotlin build caches
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.hprof
+*.apk
+*.aab
+*.log

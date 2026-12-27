@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EngTap</string>
+    <string name="accessibility_service_label">EngTap Оверлей-переводчик</string>
+    <string name="accessibility_service_summary">Быстрый захват слов и фраз прямо поверх X и других приложений</string>
+    <string name="accessibility_service_description">Позволяет EngTap отображать плавающую кнопку и делать снимок экрана по вашему нажатию для локального OCR-распознавания (ML Kit) и перевода выбранного слова или предложения. Скриншоты обрабатываются только на устройстве и никуда не отправляются.</string>
+</resources>
